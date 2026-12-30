@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Identification</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <span class="nom-site">Noël et toi ?</span>
+    </header>
+    <h1>Avant de commencer</h1>
+
+    <form action="quiz.php" method="post">
+        <p>
+            <label for="nom">Nom  </label>
+            <input type="text" id="nom" name="nom"  placeholder="Veuillez saisir le texte" >
+        </p>
+        <p id="focus"></p>
+        
+        <p>
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom"  placeholder="Veuillez saisir le texte" required>
+        </p>
+
+        <legend>Sexe</legend>
+        <br>
+        <label>
+            <input type="radio" name="sexe" value="femme" required>
+                Femme
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="sexe" value="homme">
+                Homme
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="sexe" value="non-renseigne">
+                Je préfère ne pas répondre
+        </label>
+        <br>
+        <p><label for="niveau">Niveau en français</label></p>
+            <select id="niveau" name="niveau" required>
+                <option value="">Choisis ton niveau</option>
+                <option value="A1">A1</option>
+                <option value="A2">A2</option>
+                <option value="B1">B1</option>
+                <option value="B2">B2</option>
+                <option value="C1">C1</option>
+                <option value="C2">C2</option>
+            </select>
+        <br>
+        <button class="button" type="submit">Accéder aux questions</button>
+        <br>
+    </form>
+
+    <footer>
+        <p><a href="index.html">Retour à l’accueil</a></p>
+        <p> © Si vous avez des questions ne demande pas, merci!!</p>
+    </footer>
+<script src="interaction.js"></script>
+</body>
+</html>
